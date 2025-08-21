@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Stylish Leather Jacket",
+    "price": 99.99,
+    "description": "Premium leather jacket for all seasons.",
+    "image": "https://example.com/jacket.jpg"
+  },
+  {
+    "name": "Elegant Summer Dress",
+    "price": 49.99,
+    "description": "Light and breezy dress for summer outings.",
+    "image": "https://example.com/dress.jpg"
+  },
+  {
+    "name": "Classic Sneakers",
+    "price": 79.99,
+    "description": "Comfortable sneakers for daily wear.",
+    "image": "https://example.com/sneakers.jpg"
+  }
+]
